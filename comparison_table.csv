@@ -1,0 +1,4 @@
+Approach,Accuracy,JSON Validity,Correct,Avg Time (s)
+Approach 1: Zero-Shot Direct,63.2%,100.0%,158/250,3.65
+Approach 2: Few-Shot Examples,58.8%,100.0%,147/250,3.22
+Approach 3: Chain-of-Thought,17.2%,30.4%,43/250,5.91
